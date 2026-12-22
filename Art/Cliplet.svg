@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+ <defs>
+  <linearGradient id="plum" x2=".28" y2="1"><stop stop-color="#b48bff"/><stop offset=".48" stop-color="#8142e1"/><stop offset="1" stop-color="#411487"/></linearGradient>
+  <linearGradient id="glass" x2=".38" y2="1"><stop stop-color="#351866"/><stop offset="1" stop-color="#7847d5"/></linearGradient>
+  <linearGradient id="rim" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#e1dbff"/></linearGradient>
+  <radialGradient id="light" cx=".32" cy=".18" r=".82"><stop stop-color="#ffbb91"/><stop offset=".53" stop-color="#ff675f"/><stop offset="1" stop-color="#ee254f"/></radialGradient>
+  <path id="tile" d="M512 100 C740 100 809 100 872 170 C924 227 924 295 924 512 C924 729 924 797 872 854 C809 924 740 924 512 924 C284 924 215 924 152 854 C100 797 100 729 100 512 C100 295 100 227 152 170 C215 100 284 100 512 100Z"/>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+  <path id="brackets" d="M388 302H300Q248 302 248 354V418 M636 302H724Q776 302 776 354V418 M248 606V670Q248 722 300 722H388 M636 722H724Q776 722 776 670V606" fill="none" stroke-width="55" stroke-linecap="round"/>
+ </defs>
+ <use href="#tile" transform="translate(0 18)" fill="#170633" opacity=".38" filter="url(#shadow)"/>
+ <use href="#tile" fill="url(#plum)" stroke="#aa78ed" stroke-width="4"/>
+ <rect x="248" y="302" width="528" height="420" rx="52" fill="url(#glass)"/>
+ <g fill="#27083d" stroke="#27083d" opacity=".55" transform="translate(0 16)" filter="url(#shadow)"><use href="#brackets"/><circle cx="512" cy="512" r="125"/></g>
+ <use href="#brackets" stroke="url(#rim)"/>
+ <circle cx="512" cy="512" r="124" fill="url(#light)" stroke="#ffaf9f" stroke-width="6"/>
+</svg>
