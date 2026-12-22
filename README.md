@@ -14,7 +14,9 @@ With [Homebrew](https://brew.sh) in its standard Apple silicon location:
 brew install --cask baketnk/tap/cliplet
 ```
 
-This is a personal tap, not the official Homebrew catalog. Review [the cask](https://github.com/baketnk/homebrew-tap/blob/main/Casks/cliplet.rb) before trusting it. It installs FFmpeg if needed. For a manual install, run `brew install ffmpeg`, download the [release ZIP](https://github.com/baketnk/cliplet/releases/latest) and move the unzipped app to Applications.
+This is a personal tap, not the official Homebrew catalog. Review [the cask](https://github.com/baketnk/homebrew-tap/blob/main/Casks/cliplet.rb) before trusting it. It installs FFmpeg if needed. If Homebrew asks for explicit trust, run `brew trust --cask baketnk/tap/cliplet` after review, then repeat the install command.
+
+For a manual install, run `brew install ffmpeg`, download the [release ZIP](https://github.com/baketnk/cliplet/releases/latest) and move the unzipped app to Applications.
 
 **The download is ad-hoc signed, not Apple notarized.** macOS may block it on first launch. If you trust the download, follow [Apple’s per-app instructions](https://support.apple.com/en-us/102445) in Privacy & Security. You can also build locally. No paid developer account is needed.
 
